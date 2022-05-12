@@ -1,4 +1,4 @@
-## ResearchExchange Project Wiki
+## ResearchExchange Wiki
 
 * [Home](https://github.com/SelenaChen123/ResearchExchange/wiki)
 
