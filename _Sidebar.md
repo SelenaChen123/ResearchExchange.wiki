@@ -1,4 +1,4 @@
-## Team 35 - Oracle Project Wiki
+## Research Exchange Project Wiki
 ***
 * **[Project Home Page](https://github.ncsu.edu/engr-csc-sdc/2022SpringTeam35-Oracle/wiki)**
 ***
