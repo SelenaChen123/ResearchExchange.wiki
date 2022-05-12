@@ -1,7 +1,9 @@
 ## ResearchExchange Project Wiki
 
 * [Home](https://github.ncsu.edu/engr-csc-sdc/2022SpringTeam35-Oracle/wiki)
+
 * Use Cases
+
   * [UC1 Logging In](https://github.ncsu.edu/engr-csc-sdc/2022SpringTeam35-Oracle/wiki/UC1-User-Login)
   * [UC2 Signing Up](https://github.ncsu.edu/engr-csc-sdc/2022SpringTeam35-Oracle/wiki/UC2-Sign-Up)
   * [UC3 Posting an Article](https://github.ncsu.edu/engr-csc-sdc/2022SpringTeam35-Oracle/wiki/UC3-Making-an-Article)
